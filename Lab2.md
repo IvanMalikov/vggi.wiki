@@ -4,4 +4,4 @@ Task:
 
 Result:
 
-dz2v12.mp4
+![dz2v12](https://user-images.githubusercontent.com/52180602/213004582-5ffe4ead-6b20-4820-9540-1ef4abc4dc0d.gif)
